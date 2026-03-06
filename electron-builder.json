@@ -1,0 +1,43 @@
+{
+  "appId": "com.universal.editor",
+  "productName": "Universal Web Editor",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "dist-renderer/**/*",
+    "assets/**/*",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "templates",
+      "to": "templates"
+    },
+    {
+      "from": "assets",
+      "to": "assets"
+    }
+  ],
+  "asar": true,
+  "asarUnpack": [
+    "templates/**",
+    "assets/**"
+  ],
+  "mac": {
+    "target": [
+      "dmg"
+    ]
+  },
+  "win": {
+    "target": [
+      "nsis"
+    ]
+  },
+  "linux": {
+    "target": [
+      "AppImage"
+    ]
+  }
+}
